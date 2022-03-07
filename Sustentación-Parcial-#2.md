@@ -1,5 +1,5 @@
 #  Holaaa! Aquí estará la sustentación del parcial #2 dividido en los dos puntos que fueron propuestos.
-## Punto #1 (GetArray):
+## Punto #1 (getArray):
 En este punto la función del GetArray esta destinada a instanciar un arreglo obteniendo los datos que el usuario puso en el input. Entonces en la realización de este punto se construyo identificando su tamaño y sus elementos del arreglo, pero, ¿Cómo fue esto?
 
 Primero, necesitamos una variable la cual pueda declarar el tamaño del arreglo y después se define este valor como el size.
